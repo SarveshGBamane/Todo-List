@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list app</title>
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+
+    <div class="h-screen w-screen  bg-amber-100 flex flex-col items-center justify-center " >
+
+
+        <div class="todo_app bg-red-400 w-96 h-96 p-5 rounded-xl flex flex-col justify-start items-center ">
+
+
+            <div id="heading" class="">
+                <h1 class="font-sans text-slate-800 font-bold text-3xl pb-3">Todo List</h1>
+            </div>
+
+            <div id="input" class="flex gap-3 w-full">
+
+
+                <input type="text" placeholder="Enter Tasks.." id="ip" class="flex-1 border-2 border-indigo-300 rounded-md bg-amber-50 p-3 font-bold text-base "> 
+                
+                
+                <button id="add" class="flex items-center gap-2 px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 ">
+                <i class="fa-solid fa-plus"></i>
+                Add
+                </button>
+
+            </div>
+
+            <div id="output" class="bg-yellow-200 mt-8 w-full h-full p-2 rounded-sm max-h-96 overflow-y-auto">
+                <ul id="ul" class="">
+                    <!-- <li>
+                        <p id="tasks">task 1</p>
+                        <button id="delete">Delete</button>
+                        <button id="update">Update</button>
+                    </li> -->
+                </ul>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
